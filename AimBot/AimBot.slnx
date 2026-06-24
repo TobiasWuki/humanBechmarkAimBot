@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AimBot/AimBot.vcxproj" Id="4e7a8bfe-5140-4f71-ac3c-16e643839028" />
+</Solution>

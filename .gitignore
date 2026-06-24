@@ -1,0 +1,8 @@
+Visual Studio Cache-Dateien
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.log
+*.exe
