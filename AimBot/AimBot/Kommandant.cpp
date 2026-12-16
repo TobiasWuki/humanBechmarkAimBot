@@ -20,10 +20,8 @@ Kommandant::Kommandant() {
 
         if (GetAsyncKeyState(VK_RETURN) & 0x8000) {
 
-            // 1. Tasten-Entprellung
             while (GetAsyncKeyState(VK_RETURN) & 0x8000) { Sleep(5); }
 
-            // 3. Match starten (Einmessen und die 32 Runden abfeuern)
             meinZielfernrohr.vermesseSpielfeld(bildschirmBreite, bildschirmHoehe);
             meinZielfernrohr.sucheZiel(bildschirmBreite, bildschirmHoehe);
 
